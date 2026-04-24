@@ -1,0 +1,103 @@
+body {
+
+margin: 0;
+
+font-family: Arial, sans-serif;
+
+background-color: black;
+
+color: white;
+
+}
+
+/* Navbar */
+
+.navbar {
+
+padding: 15px 30px;
+
+border-bottom: 2px solid red;
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+
+.logo {
+
+color: red;
+
+font-size: 30px;
+
+font-weight: bold;
+
+}
+
+/* Center Container */
+
+.home-container {
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+height: 90vh;
+
+}
+
+/* Login Box */
+
+.choose-box {
+
+background-color: #111010;
+
+padding: 40px;
+
+border-radius: 10px;
+
+text-align: center;
+
+width: 400px;
+
+box-shadow: 0px 0px 20px rgba(255,0,0,0.3);
+
+}
+
+/* Input */
+
+
+
+/* Button */
+
+.start-btn {
+
+margin-top: 20px;
+left: 10px;
+padding: 12px 25px;
+
+background-color: red;
+
+border: none;
+
+color: white;
+
+font-size: 16px;
+
+border-radius: 6px;
+
+cursor: pointer;
+
+
+}
+
+.start-btn:hover {
+
+background-color: rgb(240, 240, 240);
+size: 20px;
+block-size: 50px;
+color: red;
+text-overflow: clip;
+text-shadow: #111010;
+
+}

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Online Exam</title>
+
+<style>
+
+/* Netflix Style Background */
+
+body {
+
+margin: 0;
+font-family: Arial, sans-serif;
+
+background-image:
+linear-gradient(
+rgba(0,0,0,0.8),
+rgba(0,0,0,0.8)
+),
+url("https://assets.nflxext.com/ffe/siteui/vlv3/9aaf7bde-hero-background.jpg");
+
+background-size: cover;
+background-position: center;
+
+color: white;
+
+}
+
+/* Container */
+
+.container {
+
+width: 70%;
+margin: auto;
+
+background: rgba(0,0,0,0.85);
+
+padding: 30px;
+
+border-radius: 10px;
+
+margin-top: 30px;
+
+}
+
+/* Title */
+
+h1 {
+
+text-align: center;
+color: red;
+
+}
+
+/* Questions */
+
+.question {
+
+margin-bottom: 25px;
+
+}
+
+label {
+
+display: block;
+margin: 5px 0;
+
+}
+
+/* Button */
+
+button {
+
+width: 100%;
+
+padding: 15px;
+
+background: red;
+
+border: none;
+
+color: white;
+
+font-size: 18px;
+
+cursor: pointer;
+
+border-radius: 5px;
+
+}
+
+button:hover {
+
+background: darkred;
+
+}
+
+input[type="text"]{
+
+padding: 8px;
+width: 50%;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Online Exam</h1>
+
+<form action="result.html">
+
+<!-- MCQ -->
+
+<div class="question">
+
+<p>1. HTML stands for?</p>
+
+<label>
+<input type="radio" name="q1">
+Hyper Text Markup Language
+</label>
+
+<label>
+<input type="radio" name="q1">
+High Text Machine Language
+</label>
+
+<label>
+<input type="radio" name="q1">
+Hyper Tool Multi Language
+</label>
+
+</div>
+
+<div class="question">
+
+<p>2. CSS is used for?</p>
+
+<label>
+<input type="radio" name="q2">
+Styling
+</label>
+
+<label>
+<input type="radio" name="q2">
+Database
+</label>
+
+<label>
+<input type="radio" name="q2">
+Networking
+</label>
+
+</div>
+
+<!-- True False -->
+
+<div class="question">
+
+<p>3. JavaScript is a programming language.</p>
+
+<label>
+<input type="radio" name="q3"> True
+</label>
+
+<label>
+<input type="radio" name="q3"> False
+</label>
+
+</div>
+
+<div class="question">
+
+<p>4. HTML is used for styling.</p>
+
+<label>
+<input type="radio" name="q4"> True
+</label>
+
+<label>
+<input type="radio" name="q4"> False
+</label>
+
+</div>
+
+<!-- Fill in Blank -->
+
+<div class="question">
+
+<p>5. The full form of CPU is ______.</p>
+
+<input type="text">
+
+</div>
+
+<div class="question">
+
+<p>6. JavaScript file extension is ______.</p>
+
+<input type="text">
+
+</div>
+
+<!-- Checkbox -->
+
+<div class="question">
+
+<p>7. Which are programming languages?</p>
+
+<label>
+<input type="checkbox"> Java
+</label>
+
+<label>
+<input type="checkbox"> Python
+</label>
+
+<label>
+<input type="checkbox"> HTML
+</label>
+
+</div>
+
+<div class="question">
+
+<p>8. Which are web technologies?</p>
+
+<label>
+<input type="checkbox"> HTML
+</label>
+
+<label>
+<input type="checkbox"> CSS
+</label>
+
+<label>
+<input type="checkbox"> MySQL
+</label>
+
+</div>
+
+<!-- Short Answer -->
+
+<div class="question">
+
+<p>9. What is HTML?</p>
+
+<input type="text">
+
+</div>
+
+<div class="question">
+
+<p>10. What is JavaScript used for?</p>
+
+<input type="text">
+
+</div>
+
+<!-- Submit Button -->
+
+<button type="submit">
+Submit Exam
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

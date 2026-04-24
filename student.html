@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Online Exam - Home</title>
+
+<link rel="stylesheet" href="css\style.css">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<h2 class="logo">BCA EXAM</h2>
+<h3>
+    <div>
+        <button>ADMIN</button>
+         <button>Student</button>
+    </div>
+</h3>
+<h4></h4>
+
+</div>
+
+<div class="home-container">
+
+<div class="login-box">
+
+<h1>Start Online Exam</h1>
+
+<input type="text"
+id="username"
+placeholder="Enter Your Name">
+
+<br><br>
+
+<button class="start-btn"
+onclick="startExam()">
+
+Start Exam
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function startExam(){
+
+let username =
+document.getElementById("username").value;
+
+if(username === ""){
+
+alert("Enter name first");
+return;
+
+}
+
+localStorage.setItem(
+"username",
+username
+);
+
+// IMPORTANT LINE
+
+window.location.href =
+"./exam.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

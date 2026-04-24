@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Admin Create Exam</title>
+
+<link rel="stylesheet" href="C:\Users\prabh\Desktop\online examination system\online-exam-system\create-exam.css">
+
+</head>
+
+<body>
+
+<h1>Admin - Create Exam</h1>
+
+<div class="container">
+
+    <label>Question:</label>
+    <input type="text" id="question">
+
+    <label>Option A:</label>
+    <input type="text" id="optA">
+
+    <label>Option B:</label>
+    <input type="text" id="optB">
+
+    <label>Option C:</label>
+    <input type="text" id="optC">
+
+    <label>Option D:</label>
+    <input type="text" id="optD">
+
+    <label>Correct Answer:</label>
+
+    <select id="correct">
+        <option value="A">A</option>
+        <option value="B">B</option>
+        <option value="C">C</option>
+        <option value="D">D</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="addQuestion()">
+        Add Question
+    </button>
+
+    <button onclick="saveExam()">
+        Save Exam
+    </button>
+
+</div>
+
+<h2>Questions Added:</h2>
+
+<div id="questionList"></div>
+
+<script src="C:\Users\prabh\Desktop\online examination system\js\create-exam.js"></script>
+
+</body>
+</html>
